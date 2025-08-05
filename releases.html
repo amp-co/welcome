@@ -1,0 +1,229 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ampco — Releases </title> 
+  <link rel="stylesheet" href="styles.css" />
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@400;600;700&display=swap');
+
+    body {
+      font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      background-color: #fff;
+      color: #111;
+      margin: 0;
+      padding: 0 1rem;
+      text-align: left;
+    }
+
+    h1 {
+      font-weight: 700;
+      margin-top: 2rem;
+      text-align: center;
+    }
+
+    .album-container {
+      margin: 2rem auto;
+      border: 1px solid #ccc;
+      padding: 1rem;
+      border-radius: 8px;
+      max-width: 600px;
+      background-color: #fafafa;
+    }
+
+    .album-cover {
+      width: 100%;
+      max-width: 300px;
+      cursor: pointer;
+      border-radius: 8px;
+      margin-bottom: 0.5rem;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .album-title {
+      font-weight: 600;
+      font-size: 1.25rem;
+      margin-bottom: 0.5rem;
+      text-align: center;
+    }
+
+    .tracklist {
+      display: none;
+      margin-top: 1rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.95rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 0.5rem;
+      border-bottom: 1px solid #eee;
+    }
+
+    th {
+      background-color: #f5f5f5;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div id="header"></div>
+  <div id="nav"></div>
+
+  <main>
+    <h1>Releases</h1>
+
+    <!-- Album Template -->
+    <div class="album-container">
+      <img src="ep1.PNG" alt="An Iron Hand in a Velvet Glove" class="album-cover" onclick="toggleTracklist(this)" />
+      <div class="album-title">HOLDMYHAND 1st Mini Album 'An Iron Hand in a Velvet Glove'</div>
+      <div class="tracklist">
+        <table>
+          <tr><th>Track</th><th>Duration</th></tr>
+          <tr><td>Uncover</td><td>2:41</td></tr>
+          <tr><td>Easy come Easy go</td><td>3:10</td></tr>
+          <tr><td>HOLDMYHAND</td><td>3:00</td></tr>
+          <tr><td>Hot to the touch</td><td>2:40</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="album-container">
+      <img src="ep2.PNG" alt="Like a Moth to a Flame" class="album-cover" onclick="toggleTracklist(this)" />
+      <div class="album-title">HOLDMYHAND 2nd Mini Album 'Like a Moth to a Flame'</div>
+      <div class="tracklist">
+        <table>
+          <tr><th>Track</th><th>Duration</th></tr>
+          <tr><td>EGOIST</td><td>2:58</td></tr>
+          <tr><td>BEAUTIFUL</td><td>2:56</td></tr>
+          <tr><td>The last matchstick</td><td>2:34</td></tr>
+          <tr><td>My name is simjang</td><td>3:09</td></tr>
+          <tr><td>Soul city</td><td>3:12</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="album-container">
+      <img src="album1.PNG" alt="The World is My Oyster" class="album-cover" onclick="toggleTracklist(this)" />
+      <div class="album-title">HOLDMYHAND 1st Studio Album 'The World is My Oyster'</div>
+      <div class="tracklist">
+        <table>
+          <tr><th>Track</th><th>Duration</th></tr>
+          <tr><td>Head up high</td><td>01:37</td></tr>
+          <tr><td>If I own it (in my way)</td><td>03:15</td></tr>
+          <tr><td>I can't lie</td><td>04:41</td></tr>
+          <tr><td>Mine</td><td>03:46</td></tr>
+          <tr><td>Red string theory</td><td>03:13</td></tr>
+          <tr><td>Take on me</td><td>02:54</td></tr>
+          <tr><td>Set the mood</td><td>02:57</td></tr>
+          <tr><td>I like you better (when you smile)</td><td>02:53</td></tr>
+          <tr><td>Surreal</td><td>03:52</td></tr>
+          <tr><td>Imagine</td><td>02:05</td></tr>
+          <tr><td>Per se</td><td>02:50</td></tr>
+          <tr><td>To be or not to be</td><td>03:14</td></tr>
+          <tr><td>Hands</td><td>04:00</td></tr>
+          <tr><td>Pierce</td><td>03:06</td></tr>
+          <tr><td>Hayangil</td><td>02:32</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="album-container">
+      <img src="ep3.PNG" alt="Guide to the Galaxy" class="album-cover" onclick="toggleTracklist(this)" />
+      <div class="album-title">HOLDMYHAND 3rd Mini Album 'Guide to the Galaxy'</div>
+      <div class="tracklist">
+        <table>
+          <tr><th>Track</th><th>Duration</th></tr>
+          <tr><td>Don't panic</td><td>01:16</td></tr>
+          <tr><td>Handsome</td><td>02:48</td></tr>
+          <tr><td>My mind and me</td><td>03:33</td></tr>
+          <tr><td>The ship Argo</td><td>02:42</td></tr>
+          <tr><td>502</td><td>02:37</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="album-container">
+      <img src="ep4.JPEG" alt="Home is where the Heart is" class="album-cover" onclick="toggleTracklist(this)" />
+      <div class="album-title">HOLDMYHAND 4th Mini Album 'Home is where the Heart is'</div>
+      <div class="tracklist">
+        <table>
+          <tr><th>Track</th><th>Duration</th></tr>
+          <tr><td>&lt;3@?</td><td>00:49</td></tr>
+          <tr><td>WTH</td><td>02:39</td></tr>
+          <tr><td>Lemonade</td><td>02:53</td></tr>
+          <tr><td>Lay down low</td><td>03:02</td></tr>
+          <tr><td>Maison</td><td>02:54</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="album-container">
+      <img src="album2.PNG" alt="IntersteIIar" class="album-cover" onclick="toggleTracklist(this)" />
+      <div class="album-title">HOLDMYHAND 2nd Studio Album 'IntersteIIar'</div>
+      <div class="tracklist">
+        <table>
+          <tr><th>Track</th><th>Duration</th></tr>
+          <tr><td>Ready player 1</td><td>02:43</td></tr>
+          <tr><td>II</td><td>03:16</td></tr>
+          <tr><td>Andromeda</td><td>03:07</td></tr>
+          <tr><td>Idntk</td><td>02:50</td></tr>
+          <tr><td>Love me again</td><td>02:43</td></tr>
+          <tr><td>We do we</td><td>02:38</td></tr>
+          <tr><td>Beyond the world</td><td>02:51</td></tr>
+          <tr><td>Irony icon</td><td>03:31</td></tr>
+          <tr><td>Star child</td><td>02:45</td></tr>
+          <tr><td>Catch me</td><td>01:58</td></tr>
+          <tr><td>Pale blue dot</td><td>03:38</td></tr>
+          <tr><td>Million light years</td><td>03:19</td></tr>
+          <tr><td>Hand in hand</td><td>04:20</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="album-container">
+      <img src="qn.png" alt="Home is where the Heart is" class="album-cover" onclick="toggleTracklist(this)" />
+      <div class="album-title">HOLDMYHAND 5th Mini Album '?'</div>
+      <div class="tracklist">
+        <table>
+          <tr><th>Track</th><th>Duration</th></tr>
+          <tr><td>?</td><td>?</td></tr>
+          <tr><td>?</td><td>?</td></tr>
+          <tr><td>?</td><td>?</td></tr>
+          <tr><td>?</td><td>?</td></tr>
+          <tr><td>?</td><td>?</td></tr>
+        </table>
+      </div>
+    </div>
+    
+  </main>
+
+  <div id="footer"></div>
+
+  <script>
+    function toggleTracklist(el) {
+      const container = el.nextElementSibling.nextElementSibling;
+      container.style.display = container.style.display === 'block' ? 'none' : 'block';
+    }
+
+    fetch('header.html').then(res => res.text()).then(data => {
+      document.getElementById('header').innerHTML = data;
+    });
+
+    fetch('nav.html').then(res => res.text()).then(data => {
+      document.getElementById('nav').innerHTML = data;
+    });
+
+    fetch('footer.html').then(res => res.text()).then(data => {
+      document.getElementById('footer').innerHTML = data;
+    });
+  </script>
+</body>
+</html>

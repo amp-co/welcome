@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ampco — Gallery</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .gallery-section {
+      margin: 4rem 2rem;
+    }
+
+    .gallery-section h2 {
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+      text-align: center;
+      letter-spacing: 2px;
+    }
+
+    .photo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+    }
+
+    .photo-grid img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    }
+  </style>
+</head>
+<body>
+  <!-- Shared Header -->
+  <div id="header"></div>
+
+  <!-- Shared Nav -->
+  <div id="nav"></div>
+
+  <main>
+    <section class="gallery-section">
+      <h2>HOLDMYHAND</h2>
+      <div class="photo-grid">
+        <img src="images/hmh/1.jpg" alt="1">
+        <img src="images/hmh/2.jpg" alt="2">
+        <img src="images/hmh/3.jpg" alt="3">
+        <img src="images/hmh/4.jpg" alt="4">
+        <img src="images/hmh/5.jpg" alt="5">
+        <img src="images/hmh/6.jpg" alt="6">
+        <img src="images/hmh/7.jpg" alt="7">
+        <br>
+        <img src="images/hmh/8.jpg" alt="8">
+        <img src="images/hmh/9.jpg" alt="9">
+        <img src="images/hmh/10.jpg" alt="10">
+                <br>
+        <img src="images/hmh/11.jpg" alt="11">
+        <img src="images/hmh/12.jpg" alt="12">
+        <img src="images/hmh/13.jpg" alt="13">
+
+    </section>
+
+    <section class="gallery-section">
+      <h2>WJSS</h2>
+      <div class="photo-grid">
+        <img src="images/1.jpg" alt="WJSS 1">
+        <img src="images/wjss2.jpg" alt="WJSS 2">
+        <img src="images/wjss3.jpg" alt="WJSS 3">
+        <!-- Add more WJSS images here -->
+      </div>
+    </section>
+
+        <section class="gallery-section">
+      <h2>AOP</h2>
+      <div class="photo-grid">
+        <img src="images/aop1.jpg" alt="AOP 1">
+        <img src="images/aop2.jpg" alt="AOP 2">
+        <img src="images/aop3.jpg" alt="AOP 3">
+        <!-- Add more AOP images here -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Shared Footer -->
+  <div id="footer"></div>
+
+  <script>
+    fetch('header.html').then(res => res.text()).then(data => {
+      document.getElementById('header').innerHTML = data;
+    });
+
+    fetch('nav.html').then(res => res.text()).then(data => {
+      document.getElementById('nav').innerHTML = data;
+    });
+
+    fetch('footer.html').then(res => res.text()).then(data => {
+      document.getElementById('footer').innerHTML = data;
+    });
+  </script>
+</body>
+</html>

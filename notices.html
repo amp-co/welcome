@@ -1,0 +1,108 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ampco — Notice</title> 
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    body {
+      font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+        Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      background-color: #fff;
+      color: #111;
+      margin: 0;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+
+    h1 {
+      font-weight: 700;
+      margin-bottom: 2rem;
+    }
+
+    .notice-list {
+      max-width: 700px;
+      margin: 0 auto;
+      text-align: left;
+    }
+
+    .notice-item {
+      border-bottom: 1px solid #ddd;
+      padding: 1rem 0;
+    }
+
+    .notice-item:last-child {
+      border-bottom: none;
+    }
+
+    .notice-date {
+      font-weight: 600;
+      color: #666;
+      margin-bottom: 0.25rem;
+      font-size: 0.9rem;
+    }
+
+    .notice-title {
+      font-weight: 600;
+      font-size: 1.1rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .notice-content {
+      font-size: 1rem;
+      line-height: 1.4;
+    }
+  </style>
+</head>
+<body>
+  <div id="header"></div>
+  <div id="nav"></div>
+
+  <main>
+    <h1>Notices</h1>
+
+    <div class="notice-list">
+      <div class="notice-item">
+        <div class="notice-date">2025-08-01</div>
+        <div class="notice-title">New HOLDMYHAND EP Announcement</div>
+        <div class="notice-content">
+          We are excited to announce HOLDMYHAND's upcoming 5th EP releasing in Sept 2025.
+      </div>
+
+      <div class="notice-item">
+        <div class="notice-date">2025-07-20</div>
+        <div class="notice-title">New WJTV Updates</div>
+        <div class="notice-content">
+            WJTV has released new episodes featuring behind-the-scenes content from the latest WJSS outings. Check it out on our YouTube channel.
+        </div>
+      </div>
+
+      <div class="notice-item">
+        <div class="notice-date">2025-08-01</div>
+        <div class="notice-title">AMPNGG is coming</div>
+        <div class="notice-content">
+            We are thrilled to announce the debut of our new girl group, set to release their first single in 2026. Stay tuned for more updates!
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <div id="footer"></div>
+
+  <script>
+    fetch('header.html').then(res => res.text()).then(data => {
+      document.getElementById('header').innerHTML = data;
+    });
+
+    fetch('nav.html').then(res => res.text()).then(data => {
+      document.getElementById('nav').innerHTML = data;
+    });
+
+    fetch('footer.html').then(res => res.text()).then(data => {
+      document.getElementById('footer').innerHTML = data;
+    });
+  </script>
+</body>
+</html>

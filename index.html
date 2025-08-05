@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ampco</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* Container to hold video and main content */
+    #video-content-wrapper {
+      position: relative;
+      overflow: hidden; /* crop overflow */
+      min-height: 100px; /* adjust height as needed */
+    }
+
+    /* Video styling */
+    #background-video {
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      width: 100%;
+      height: 100%;
+      object-fit : cover; /* cover the container */
+      filter: brightness(0.8); /* Optional for text readability */
+      z-index: 0;
+    }
+
+    /* Main content above video */
+    main {
+      position: relative;
+      z-index: 1;
+      color: white;
+      padding: 3rem 2rem;
+      text-align: center;
+      background: transparent;
+      min-height: 900px; /* same as container */
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    /* Keep header and nav on top */
+    #header, #nav {
+      position: relative;
+      z-index: 2;
+    }
+  </style>
+</head>
+<body>
+  <!-- Shared Header -->
+  <div id="header"></div>
+
+  <!-- Shared Nav -->
+  <div id="nav"></div>
+
+  <!-- Video and Main Content -->
+  <div id="video-content-wrapper">
+    <video id="background-video" autoplay muted loop playsinline>
+      <source src="your-video.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+
+    <main>
+      <h2>Welcome to ampco.</h2>
+      <p>All made possible.</p>
+    </main>
+  </div>
+
+  <!-- Shared Footer -->
+  <div id="footer"></div>
+
+  <script>
+    fetch('header.html').then(res => res.text()).then(data => {
+      document.getElementById('header').innerHTML = data;
+    });
+
+    fetch('nav.html').then(res => res.text()).then(data => {
+      document.getElementById('nav').innerHTML = data;
+    });
+
+    fetch('footer.html').then(res => res.text()).then(data => {
+      document.getElementById('footer').innerHTML = data;
+    });
+  </script>
+</body>
+</html>
+

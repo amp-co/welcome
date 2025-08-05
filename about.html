@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ampco — About</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Shared Header -->
+  <div id="header"></div>
+
+  <!-- Shared Nav -->
+  <div id="nav"></div>
+
+  <main>
+    <h2>About ampco</h2>
+    <p>
+      Founded in 2018 as <em>JOYGROUND Entertainment</em>, ampco began as a music production company dedicated to crafting unique soundscapes. Over time, it expanded its vision, evolving into <strong>all made possible company</strong>, embracing creativity across multiple disciplines. In 2021, ampco debuted the groups <strong>AOP</strong> and <strong>WJSS</strong>, further establishing its presence in the music industry.
+    </p>
+    <p>
+      Our subsidiary label, <em>amp.AI</em>, launched in 2025, pioneers the fusion of artificial intelligence and music production, debuting the AI-driven group <strong>HOLDMYHAND</strong>, formed through the survival show <strong>catchtheboys</strong> in partnership with mnet. With a passion for artistry and technology, ampco continues to redefine the future of entertainment.
+    </p>
+
+    <div style="margin-top: 2rem;">
+      <h3>Follow us</h3>
+      <p>
+        <a href="https://www.youtube.com/@officialampco" target="_blank">YouTube</a> |
+        <a href="https://www.instagram.com/h_ldmyhand/" target="_blank">Instagram</a> |
+        <a href="https://open.spotify.com/show/00SMrPSDwvT1KiyNAKddck?si=4ebb2cfcdc3f441a" target="_blank">Spotify</a>
+      </p>
+    </div>
+  </main>
+
+  <!-- Shared Footer -->
+  <div id="footer"></div>
+
+  <script>
+    fetch('header.html').then(res => res.text()).then(data => {
+      document.getElementById('header').innerHTML = data;
+    });
+
+    fetch('nav.html').then(res => res.text()).then(data => {
+      document.getElementById('nav').innerHTML = data;
+    });
+
+    fetch('footer.html').then(res => res.text()).then(data => {
+      document.getElementById('footer').innerHTML = data;
+    });
+  </script>
+</body>
+</html>
